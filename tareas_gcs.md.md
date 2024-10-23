@@ -70,3 +70,5 @@ La **gestión de la entrega**, también conocida como **gestión de la liberaci�
 - **Distribución controlada** del software a los usuarios finales o entornos de producción.
 
 El manejo adecuado de las liberaciones asegura que los usuarios reciban versiones del software estables y funcionales, minimizando el riesgo de problemas en el despliegue.
+
+![kimvce](https://c1.klipartz.com/pngpicture/778/742/sticker-png-office-logo-drawing-microsoft-office-animation-job-employment-management-sharing.png)
