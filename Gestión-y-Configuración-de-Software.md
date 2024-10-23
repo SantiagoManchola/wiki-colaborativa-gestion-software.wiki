@@ -7,7 +7,7 @@
 3. [¿Para qué sirve la Gestión de Configuración del Software?](./utilidad-gcs.md)
 4. [Diferencia entre una versión y una liberación del producto software](./version-vs-liberacion.md)
 5. [Cinco elementos de configuración del software](./elementos-configuracion.md)
-6. [Tareas de la Gestión de Configuración del Software (GCS)](./tareas-gcs.md)
+6. [Tareas de la Gestión de Configuración del Software (GCS)](./tareas_gcs.md)
 7. [¿En qué consiste la auditoría de la configuración del software?](./auditoria_software.md)
 8. [¿Para qué se generan los informes de estado de GCS?](./informes-estado-gcs.md)
 
