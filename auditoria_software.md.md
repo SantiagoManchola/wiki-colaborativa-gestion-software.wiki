@@ -6,6 +6,8 @@ La **auditoría de la configuración del software** es una de las tareas clave d
 
 La auditoría de la configuración del software tiene como objetivo verificar, de manera sistemática, que el sistema cumple con los requisitos funcionales y técnicos a través de la revisión de los elementos de configuración. Este proceso también evalúa la exactitud de la documentación asociada y confirma que todos los cambios realizados han sido gestionados adecuadamente. A continuación se detallan los aspectos clave que se auditan:
 
+![AUDITORIA](https://auditoriagroup.com.ar/wp-content/uploads/que-es-el-control-de-la-configuracion.webp)
+
 ### 1. **Verificación de la Integridad de los Elementos de Configuración**
 
 Una de las primeras tareas de la auditoría es verificar que todos los elementos de configuración están correctamente identificados y gestionados. Esto implica revisar si:
