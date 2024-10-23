@@ -31,3 +31,6 @@ Las organizaciones a menudo tienen requisitos específicos de rendimiento y func
 - **Cumplimiento de regulaciones**: Diferentes industrias o países tienen regulaciones particulares que exigen que el software se configure de una manera que garantice el cumplimiento, ya sea en términos de seguridad de datos (por ejemplo, GDPR) o de almacenamiento (regulaciones de retención de datos).
 
 Estas variaciones permiten que el software se ajuste a los objetivos específicos de negocio y los límites técnicos, garantizando que funcione de manera eficiente y segura en cada contexto particular.
+
+
+![Imágen](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.goconqr.com%2Fmapamental%2F20084343%2Fconfiguracion-de-software&psig=AOvVaw0orvDy7ZgqfV6TEaD6HYHk&ust=1729795296324000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOja3-GTpYkDFQAAAAAdAAAAABAK)
