@@ -18,7 +18,7 @@
 ### [Tres razones por las cuales el software se presenta en diversas configuraciones](./razones_configuraciones.md)
 Explica las tres principales razones que justifican las diversas configuraciones del software, incluyendo su entorno de ejecución, sus usuarios, y las variaciones en los requisitos del sistema.
 
-### [Diferencia entre el mantenimiento y la Gestión de Configuración del Software (GCS)](./diferencia_mantenimiento-_gcs.md)
+### [Diferencia entre el mantenimiento y la Gestión de Configuración del Software (GCS)](./diferencia_mantenimiento_gcs.md)
 Detalla la diferencia clave entre el mantenimiento del software y la GCS, enfocándose en cómo cada uno aborda los cambios en el software a lo largo de su ciclo de vida.
 
 ### [¿Para qué sirve la Gestión de Configuración del Software?](./utilidad_gcs.md)
