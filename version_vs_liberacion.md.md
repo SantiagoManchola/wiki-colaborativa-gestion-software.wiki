@@ -2,6 +2,8 @@
 
 En el desarrollo de software, los términos **versión** y **liberación** son utilizados con frecuencia, pero tienen significados distintos. Entender la diferencia entre ambos es crucial para la correcta gestión de proyectos y la planificación de actualizaciones. A continuación, se exploran ambos conceptos y sus diferencias clave.
 
+![imec](https://www.albaibs.es/wp-content/uploads/2020/11/dibujo-puntos-de-venta-fidelizacion.png)
+
 ## 1. **Versión del Software**
 
 Una **versión** del software se refiere a un estado específico del producto en su ciclo de vida. Es el resultado de haber implementado un conjunto de cambios o mejoras al software existente. Las versiones están identificadas mediante un sistema de numeración que refleja el nivel de cambio aplicado.
