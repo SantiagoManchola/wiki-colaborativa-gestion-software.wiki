@@ -53,8 +53,8 @@ Finalmente, la auditoría evalúa el **estado del sistema** en su conjunto, veri
 
 Este paso garantiza que el sistema es estable y coherente, y que se encuentra en condiciones de ser utilizado en el entorno objetivo sin riesgos de fallos inesperados.
 
+![AUDI](https://icc.fcen.uba.ar/wp-content/uploads/2019/10/auditoria-software.jpg)
 ---
-
 ## Tipos de Auditoría de la Configuración
 
 Existen dos tipos principales de auditorías de configuración, dependiendo del propósito y la etapa del ciclo de vida en la que se realicen:
@@ -78,3 +78,5 @@ La auditoría de la configuración del software es esencial para garantizar la *
 - Se cumple con los estándares y normativas de calidad.
 
 Al llevar a cabo auditorías periódicas, las organizaciones pueden reducir significativamente los riesgos de errores, fallos y malentendidos, lo que se traduce en productos de software más confiables y de alta calidad.
+
+![TIPOS DE AUDI](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAM-DdEdUpynL_w28cOT0cxcfpdVqVq1GdS30hrcc-IAdrStJXu09mnC8ZCLUqaP0JGSK6-G_CuxslykdZ2xImks2wsAjcqHyLBtCaISi8i4szNCvKqsKvY0q3rNdqkE8rIlQMcnjz50JT/w1200-h630-p-k-no-nu/Mapa+mental+3.png)
