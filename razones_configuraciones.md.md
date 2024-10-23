@@ -33,4 +33,4 @@ Las organizaciones a menudo tienen requisitos específicos de rendimiento y func
 Estas variaciones permiten que el software se ajuste a los objetivos específicos de negocio y los límites técnicos, garantizando que funcione de manera eficiente y segura en cada contexto particular.
 
 
-![ola](https://cdn.goconqr.com/uploads/media/image/23174381/desktop_81f95c88-35c0-4c61-afb8-7d6a52b7c09e.jpeg)
+
