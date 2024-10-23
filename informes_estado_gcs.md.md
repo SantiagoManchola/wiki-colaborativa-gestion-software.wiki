@@ -84,3 +84,4 @@ Generar informes de estado dentro del proceso de GCS tiene varios beneficios cla
 - **Mejor Comunicación:** Facilitan la comunicación entre los equipos y garantizan que todos tengan acceso a la misma información.
 
 - **Toma de Decisiones Eficiente:** Proporcionan la información necesaria para tomar decisiones rápidas y bien informadas sobre la gestión del proyecto.
+![kimd](https://png.pngtree.com/png-vector/20210629/ourmid/pngtree-cms-information-management-illustration-cartoon-interface-elements-png-image_3528749.jpg)
