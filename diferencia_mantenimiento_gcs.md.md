@@ -30,6 +30,8 @@ La GCS, por otro lado, es un proceso de control que se ocupa de la **integridad 
 
 En resumen, la GCS es responsable de mantener el **control de versiones**, asegurar la **trazabilidad** de los cambios y proteger la **integridad** del software en todas sus fases. 
 
+![GCS](https://aprendeinformaticas.com/wp-content/uploads/2023/06/Equipo-de-Trabajo-de-Softwaer.png)
+
 ## 3. **Diferencia Principal**
 
 La diferencia principal entre el **mantenimiento del software** y la **Gestión de Configuración del Software (GCS)** radica en el **objetivo** de cada uno:
@@ -48,6 +50,7 @@ El mantenimiento del software y la GCS son dos procesos que se complementan mutu
 
 Ambos procesos son esenciales para garantizar la calidad, estabilidad y evolución controlada del software.
 
+![Man. de Software vs GCS](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtIe6IrGFAvwWOjCr0PCqlzgL-uExGqHgPNry6Zd-8YgWwXkDWas4FfUn9MRYLNeCgnNDRkzE-UPm60jWdOM04z9kp6u7HsPs9DSsDBQYCGnMUqxABtppsJf-07SJ7fktALOdmLy0_ZscZ/s1600/7+T%25C3%25A9cnicas+de+levantamiento+de+requerimientos+-+Tormenta+de+ideas.jpg)
 
 
 ---
