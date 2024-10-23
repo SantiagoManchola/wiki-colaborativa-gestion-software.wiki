@@ -74,3 +74,5 @@ Imaginemos que una empresa de software está trabajando en un producto llamado "
 - Después de una revisión final, deciden que la **versión 1.2.0** está lista para ser utilizada por los usuarios. Entonces, liberan esta versión al público como la **"Liberación 1.2.0"** de AppX.
 
 Aquí, la versión 1.2.0 es la que ha pasado por varias fases de desarrollo y pruebas, mientras que la liberación se refiere al acto de hacerla disponible para los usuarios.
+
+![fgr](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMsZoQOeGOqEvIIbziCNxgHVIhb9L8sQkPA&s)
