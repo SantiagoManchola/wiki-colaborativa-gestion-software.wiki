@@ -2,14 +2,14 @@
 
 ## Contenido
 
-1. [Tres razones por las cuales el software se presenta en diversas configuraciones](./razones-configuraciones.md)
-2. [Diferencia entre el mantenimiento y la Gestión de Configuración del Software (GCS)](./diferencia-mantenimiento-gcs.md)
-3. [¿Para qué sirve la Gestión de Configuración del Software?](./utilidad-gcs.md)
-4. [Diferencia entre una versión y una liberación del producto software](./version-vs-liberacion.md)
-5. [Cinco elementos de configuración del software](./elementos-configuracion.md)
+1. [Tres razones por las cuales el software se presenta en diversas configuraciones](./razones_configuraciones.md)
+2. [Diferencia entre el mantenimiento y la Gestión de Configuración del Software (GCS)](./diferencia_mantenimiento_gcs.md)
+3. [¿Para qué sirve la Gestión de Configuración del Software?](./utilidad_gcs.md)
+4. [Diferencia entre una versión y una liberación del producto software](./version_vs_liberacion.md)
+5. [Cinco elementos de configuración del software](./elementos_configuracion.md)
 6. [Tareas de la Gestión de Configuración del Software (GCS)](./tareas_gcs.md)
 7. [¿En qué consiste la auditoría de la configuración del software?](./auditoria_software.md)
-8. [¿Para qué se generan los informes de estado de GCS?](./informes-estado-gcs.md)
+8. [¿Para qué se generan los informes de estado de GCS?](./informes_estado_gcs.md)
 
 ---
 
