@@ -34,4 +34,4 @@ Las organizaciones a menudo tienen requisitos específicos de rendimiento y func
 
 Estas variaciones permiten que el software se ajuste a los objetivos específicos de negocio y los límites técnicos, garantizando que funcione de manera eficiente y segura en cada contexto particular.
 
-![imvedlc](https://png.pngtree.com/png-clipart/20230817/original/pngtree-software-developer-semi-flat-color-vector-character-simple-adult-job-vector-picture-image_10980708.png)
+![mldsm](https://media.istockphoto.com/id/1470350238/es/vector/desarrollador-de-software-que-trabaja-con-ordenadores.jpg?s=612x612&w=0&k=20&c=2W-Jrc5_y9zfeACclgo9OAMnyHvOOVWGzsfd94tOJc0=)
