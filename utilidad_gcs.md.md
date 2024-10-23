@@ -57,3 +57,5 @@ La GCS proporciona un **registro centralizado y detallado** de todo el historial
 - Estimar de manera más precisa el impacto de los cambios futuros en términos de tiempo, recursos y riesgos.
 
 La GCS también facilita la previsión y el análisis de riesgos, ayudando a los equipos de desarrollo a priorizar tareas basadas en datos reales y no en suposiciones.
+
+![smoc](https://png.pngtree.com/png-vector/20210629/ourlarge/pngtree-cms-information-management-illustration-data-visualization-png-image_3528751.jpg)
