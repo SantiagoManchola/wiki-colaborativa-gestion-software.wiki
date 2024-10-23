@@ -15,6 +15,8 @@ Existen cuatro tipos principales de mantenimiento de software:
 
 En resumen, el mantenimiento del software se enfoca en mantener y mejorar la **funcionalidad operativa** del software a lo largo del tiempo, asegurando que continúe cumpliendo con los requisitos del usuario final o del negocio.
 
+![Man. de Software](https://chatgpt.com/c/671946c5-75b0-800b-8562-4e8b2a58c5b8)
+
 ## 2. **Gestión de Configuración del Software (GCS)**
 
 La GCS, por otro lado, es un proceso de control que se ocupa de la **integridad y la coherencia** de los productos de software a lo largo de todo su ciclo de vida. Se asegura de que los cambios realizados en el software, durante el desarrollo, pruebas, mantenimiento o uso, se gestionen de manera organizada y controlada.
@@ -45,5 +47,7 @@ El mantenimiento del software y la GCS son dos procesos que se complementan mutu
 - **La GCS facilita el mantenimiento**, ya que proporciona un control de cambios estructurado que ayuda a los equipos de desarrollo y mantenimiento a implementar mejoras y correcciones de manera eficiente y sin introducir nuevos problemas.
 
 Ambos procesos son esenciales para garantizar la calidad, estabilidad y evolución controlada del software.
+
+
 
 ---
