@@ -30,7 +30,7 @@ La GCS, por otro lado, es un proceso de control que se ocupa de la **integridad 
 
 En resumen, la GCS es responsable de mantener el **control de versiones**, asegurar la **trazabilidad** de los cambios y proteger la **integridad** del software en todas sus fases. 
 
-![GCS](https://aprendeinformaticas.com/wp-content/uploads/2023/06/Equipo-de-Trabajo-de-Softwaer.png)
+![GCS](https://blog.invgate.com/hubfs/configuration-management-database-cmdb-definition.jpg)
 
 ## 3. **Diferencia Principal**
 
