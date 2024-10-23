@@ -2,6 +2,8 @@
 
 El software se presenta en diversas configuraciones debido a factores técnicos y de negocio que exigen adaptabilidad y flexibilidad en su despliegue. A continuación, se detallan tres razones clave que justifican esta diversidad:
 
+![imve](https://media.istockphoto.com/id/1421646244/es/vector/desarrollador-de-software-backend-dise%C3%B1o-plano.jpg?s=612x612&w=0&k=20&c=WzZfyipBDuY3kSDveAdKogtNZEG6QhRAM5sEhj2RfVg=)
+
 ## 1. Entornos de Ejecución Diferentes
 
 El software debe adaptarse a una amplia gama de entornos de ejecución que pueden variar significativamente en términos de hardware, sistemas operativos, y plataformas. Estos entornos incluyen:
