@@ -2,6 +2,7 @@
 
 La **Gestión de Configuración del Software (GCS)** es un proceso fundamental para controlar y rastrear los cambios dentro del ciclo de vida de un sistema de software. A través de la GCS, las organizaciones pueden asegurarse de que el software sea coherente y de alta calidad, mientras minimizan los errores y malentendidos que surgen debido a cambios no controlados. La GCS se compone de varias **tareas clave** que trabajan en conjunto para gestionar de manera eficiente los elementos de configuración del software.
 
+![kicme](https://cdn.imgbin.com/16/22/7/imgbin-management-marketing-information-search-engine-optimization-technology-marketing-cMAyPvAX0bjnu1snMie3Kx7xb.jpg)
 A continuación, se detallan las principales tareas de la GCS:
 
 ## 1. **Identificación de Configuración**
