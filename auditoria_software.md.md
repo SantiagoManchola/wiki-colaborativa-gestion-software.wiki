@@ -28,7 +28,6 @@ Compara la configuración actual del software con los estándares establecidos p
 
 Analiza los riesgos asociados con las brechas de configuración encontradas. Determina el impacto potencial de estas brechas en la seguridad, el rendimiento o la operación general del software.
 
-![AUDI](https://icc.fcen.uba.ar/wp-content/uploads/2019/10/auditoria-software.jpg)
 
 ### 6. **Proporcionar Recomendaciones**
 
@@ -41,6 +40,8 @@ Trabaja con los equipos responsables para aplicar las recomendaciones propuestas
 ### 8. **Realizar Auditorías Periódicas**
 
 La auditoría de la configuración del software debe ser un proceso continuo. Realiza auditorías periódicas para garantizar que la configuración se mantenga alineada con los estándares y para identificar nuevas brechas que puedan surgir.
+
+![AUDI](https://icc.fcen.uba.ar/wp-content/uploads/2019/10/auditoria-software.jpg)
 
 ---
 ## Tipos de Auditoría de la Configuración
